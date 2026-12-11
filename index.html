@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>document.documentElement.classList.add('js')</script>
+<title>BLdesign – Meble na wymiar | Małopolska</title>
+<meta name="description" content="Projektowanie i produkcja mebli na wymiar: kuchnie, łazienki, sypialnie, szafy wnękowe, garderoby. Pomiar, transport i montaż. Jabłonka, Nowy Targ, Zakopane, Kraków.">
+<meta property="og:title" content="BLdesign – Meble na wymiar"><meta property="og:type" content="website">
+<meta property="og:image" content="https://i.ibb.co/CKSVNt58/495378354-122096960798866706-734681362168950849-n.png">
+<link rel="icon" href="https://i.ibb.co/ns3ZXw2Z/784928609-122196532040866706-1334739189342741292-n.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,600;1,400&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--k:#fff;--w:#000;--g:#6b6b6b;--l:#d9d9d9;--d:'Bodoni Moda',Georgia,serif;--b:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--k);color:var(--w);font:300 1.05rem/1.7 var(--b)}
+a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--w);outline-offset:4px}
+.wrap{width:min(1200px,92%);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:1rem 4%;background:linear-gradient(#fffd,#fff0)}
+header img{width:46px;height:46px;border-radius:50%;filter:grayscale(1)}
+nav{display:flex;gap:1.6rem;font-size:.95rem}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.hero{min-height:100svh;position:relative;display:grid;align-items:end;overflow:hidden;padding:0 0 9vh}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.95);animation:zoom 22s ease-out forwards}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#fff0 30%,#fff 92%)}
+.hero .wrap{position:relative;z-index:2}
+h1,h2{font-family:var(--d);font-weight:400;line-height:1.05}
+h1{font-size:clamp(2.8rem,8vw,7rem);max-width:12ch;animation:up 1.2s .2s both}
+.hero p{max-width:46ch;margin:1.5rem 0 2rem;color:#333;animation:up 1.2s .5s both}
+.btn{display:inline-block;padding:.9rem 2rem;border:1px solid var(--w);text-decoration:none;font-weight:600;transition:.3s}
+.btn:hover,.btn.f{background:var(--w);color:var(--k)}.btn.f:hover{background:none;color:var(--w)}
+.hero .btn{animation:up 1.2s .8s both}
+section.dark,footer.dark{--k:#000;--w:#fff;--g:#9a9a9a;--l:#262626;background:var(--k);color:var(--w)}
+section{padding:clamp(4rem,10vw,8rem) 0}
+h2{font-size:clamp(2rem,5vw,3.8rem);margin-bottom:2rem}
+.two{display:grid;grid-template-columns:1fr 1.3fr;gap:4vw}
+.lead{font-size:1.2rem}.two p+p{margin-top:1.2rem;color:#444}
+.svc{list-style:none;padding:0;border-top:1px solid var(--l)}
+.svc li{font-family:var(--d);font-size:clamp(1.6rem,4vw,2.8rem);padding:1rem 0;border-bottom:1px solid var(--l);color:var(--g);transition:.35s}
+.svc li:hover{color:var(--w);padding-left:1.5rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:s;padding:0;list-style:none}
+.steps li{counter-increment:s;border-top:1px solid var(--w);padding-top:1rem}
+.steps li:before{content:counter(s);font-family:var(--d);font-size:2.4rem;display:block}
+.steps b{font-weight:600}.steps span{display:block;color:var(--g);font-size:.95rem}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.gal button{all:unset;cursor:zoom-in;overflow:hidden;aspect-ratio:4/5;display:block}
+.gal button:focus-visible{outline:2px solid #000}
+.gal img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .5s,transform .8s}
+.gal button:hover img{filter:none;transform:scale(1.04)}
+.area{font-family:var(--d);font-size:clamp(1.3rem,3vw,2rem);color:var(--g);max-width:30ch}
+.k a{display:block;font-family:var(--d);font-size:clamp(1.6rem,4vw,3rem);text-decoration:none;width:fit-content}
+.k a:hover{text-decoration:underline;text-underline-offset:8px}
+.soc{display:flex;gap:2rem;margin-top:2rem}
+footer{padding:2rem 0;color:var(--g);font-size:.9rem}
+dialog{border:0;background:#000f;color:#fff;width:100%;height:100%;max-width:none;max-height:none;padding:0}
+dialog::backdrop{background:#000}dialog img{position:absolute;inset:4rem;margin:auto;max-width:calc(100% - 8rem);max-height:calc(100% - 8rem)}
+dialog button{position:absolute;background:none;border:1px solid #fff5;color:#fff;width:48px;height:48px;font-size:1.4rem;cursor:pointer}
+.x{top:1rem;right:1rem}.p{left:1rem;top:50%}.n{right:1rem;top:50%}
+.js .rv{opacity:0;transition:opacity 1s}.js .rv.in{opacity:1}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}@keyframes zoom{from{transform:scale(1.12)}}
+@media(max-width:800px){nav{display:none}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}dialog img{inset:4rem 1rem;max-width:calc(100% - 2rem)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1}}
+</style></head><body>
+<header><a href="#top" aria-label="BLdesign"><img src="https://i.ibb.co/ns3ZXw2Z/784928609-122196532040866706-1334739189342741292-n.jpg" alt="Logo BLdesign"></a>
+<nav><a href="#uslugi">Usługi</a><a href="#realizacje">Realizacje</a><a href="#kontakt">Kontakt</a></nav></header>
+<main id="top">
+<div class="hero"><img src="https://i.ibb.co/CKSVNt58/495378354-122096960798866706-734681362168950849-n.png" alt="Meble na wymiar wykonane przez BLdesign">
+<div class="wrap"><h1>Meble na wymiar</h1><p>Projektuję i wykonuję meble na zamówienie. Od pomiaru po montaż, w całej Małopolsce i nie tylko.</p><a class="btn f" href="#kontakt">Umów bezpłatną wycenę</a></div></div>
+
+<section><div class="wrap two"><h2 class="rv">Wnętrze, w którym czujesz się komfortowo</h2>
+<div class="rv"><p class="lead">Założyłem BLdesign dla osób, które cenią jakość, profesjonalizm i indywidualne podejście.</p>
+<p>Ponad 20 lat w branży meblarskiej pozwala mi proponować rozwiązania, które są funkcjonalne, nowoczesne i dopasowane do Twojej przestrzeni: w domu, mieszkaniu, biurze lub sklepie.</p></div></div></section>
+
+<section id="uslugi" style="padding-top:0"><div class="wrap"><h2 class="rv">Co wykonuję</h2>
+<ul class="svc rv"><li>Meble kuchenne</li><li>Meble łazienkowe</li><li>Meble sypialniane</li><li>Meble biurowe</li><li>Szafy wnękowe</li><li>Garderoby</li><li>Lady sklepowe</li></ul></div></section>
+
+<section class="dark"><div class="wrap"><h2 class="rv">Cały proces w jednych rękach</h2>
+<ol class="steps rv"><li><b>Pomiar</b><span>Przyjeżdżam i mierzę na miejscu.</span></li><li><b>Projekt</b><span>Wspólnie ustalamy układ i materiały.</span></li><li><b>Produkcja</b><span>Wykonuję meble według projektu.</span></li><li><b>Transport i montaż</b><span>Dowożę i montuję u Ciebie.</span></li></ol></div></section>
+
+<section id="realizacje" style="padding-top:0"><div class="wrap"><h2 class="rv">Realizacje</h2><div class="gal" id="gal"></div></div></section>
+
+<section><div class="wrap two"><h2 class="rv">Działam w Małopolsce</h2>
+<p class="area rv">Kraków, Jabłonka, Nowy Targ, Zakopane, Rabka-Zdrój, Wadowice, Nowy Sącz, Myślenice. Dojeżdżam także dalej.</p></div></section>
+
+<section id="kontakt" class="dark"><div class="wrap k"><h2 class="rv">Porozmawiajmy o Twoich meblach</h2>
+<a href="tel:+48571363088">+48 571 363 088</a><a href="mailto:bldesign.meble@gmail.com">bldesign.meble@gmail.com</a>
+<p style="margin-top:1.5rem;color:var(--g)">Orkana 2, 34-480 Jabłonka</p>
+<div class="soc"><a href="https://www.facebook.com/BldesignLeslawBarasciakmeblenawymiar/" target="_blank" rel="noopener">Facebook / Messenger</a><a href="https://www.instagram.com/bldesignmeble" target="_blank" rel="noopener">Instagram</a></div></div></section>
+</main>
+<footer class="dark"><div class="wrap">© 2026 BLdesign. Meble na wymiar.</div></footer>
+<dialog id="lb" aria-label="Podgląd zdjęcia"><button class="x" aria-label="Zamknij">×</button><button class="p" aria-label="Poprzednie">‹</button><img alt="Realizacja BLdesign"><button class="n" aria-label="Następne">›</button></dialog>
+<script>
+const P=["nM4Tt0vC/743214741-122190702434866706-5581619288550109323","DDwF7Vgk/742241812-122190702476866706-6849822433417656821","YGxLt3g/742362089-122190702530866706-754546443482466684","V05BS6GC/742186073-122190702572866706-1817195624141388455","zWsZvZkF/743496910-122190702614866706-9066447215874832485","WpYgdqWR/763205089-122194065374866706-1592740344180321751","hx7D9y38/763692457-122194065344866706-329745125617210709","jPbHRf2f/763298613-122194065416866706-5301853869021329888","JjRxd4LB/763700993-122194065314866706-1390668107022955640"].map(s=>`https://i.ibb.co/${s}-n.jpg`);
+const g=document.getElementById('gal');
+P.forEach((u,n)=>g.insertAdjacentHTML('beforeend',`<button class="rv" data-i="${n}" aria-label="Powiększ zdjęcie ${n+1}"><img src="${u}" alt="Realizacja mebli na wymiar ${n+1}" loading="lazy"></button>`));
+const dlg=document.getElementById('lb'),im=dlg.querySelector('img'),L=[...g.children];let i=0;
+const show=n=>{i=(n+L.length)%L.length;im.src=P[i]};
+L.forEach((b,n)=>b.onclick=()=>{show(n);dlg.showModal()});
+dlg.querySelector('.x').onclick=()=>dlg.close();dlg.querySelector('.p').onclick=()=>show(i-1);dlg.querySelector('.n').onclick=()=>show(i+1);
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script></body></html>
