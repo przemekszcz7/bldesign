@@ -20,11 +20,12 @@ header img{width:46px;height:46px;border-radius:50%;filter:grayscale(1)}
 nav{display:flex;gap:1.6rem;font-size:.95rem}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .hero{min-height:100svh;position:relative;display:grid;align-items:end;overflow:hidden;padding:0 0 9vh}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.95);animation:zoom 22s ease-out forwards}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#fff0 30%,#fff 92%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#fff0 55%,#fffa)}
 .hero .wrap{position:relative;z-index:2}
+.box{background:#fff;color:#000;width:fit-content;max-width:100%;padding:clamp(1.4rem,3vw,2.6rem) clamp(1.4rem,4vw,3.2rem)}
 h1,h2{font-family:var(--d);font-weight:400;line-height:1.05}
 h1{font-size:clamp(2.8rem,8vw,7rem);max-width:12ch;animation:up 1.2s .2s both}
-.hero p{max-width:46ch;margin:1.5rem 0 2rem;color:#333;animation:up 1.2s .5s both}
+.hero p{max-width:46ch;margin:1.2rem 0 1.8rem;color:#222;animation:up 1.2s .5s both}
 .btn{display:inline-block;padding:.9rem 2rem;border:1px solid var(--w);text-decoration:none;font-weight:600;transition:.3s}
 .btn:hover,.btn.f{background:var(--w);color:var(--k)}.btn.f:hover{background:none;color:var(--w)}
 .hero .btn{animation:up 1.2s .8s both}
@@ -62,8 +63,8 @@ dialog button{position:absolute;background:none;border:1px solid #fff5;color:#ff
 <header><a href="#top" aria-label="BLdesign"><img src="https://i.ibb.co/ns3ZXw2Z/784928609-122196532040866706-1334739189342741292-n.jpg" alt="Logo BLdesign"></a>
 <nav><a href="#uslugi">Usługi</a><a href="#realizacje">Realizacje</a><a href="#kontakt">Kontakt</a></nav></header>
 <main id="top">
-<div class="hero"><img src="https://i.ibb.co/CKSVNt58/495378354-122096960798866706-734681362168950849-n.png" alt="Meble na wymiar wykonane przez BLdesign">
-<div class="wrap"><h1>Meble na wymiar</h1><p>Projektuję i wykonuję meble na zamówienie. Od pomiaru po montaż, w całej Małopolsce i nie tylko.</p><a class="btn f" href="#kontakt">Umów bezpłatną wycenę</a></div></div>
+<div class="hero"><img referrerpolicy="no-referrer" src="https://i.ibb.co/CKSVNt58/495378354-122096960798866706-734681362168950849-n.png" alt="Meble na wymiar wykonane przez BLdesign">
+<div class="wrap"><div class="box"><h1>Meble na wymiar</h1><p>Projektuję i wykonuję meble na zamówienie. Od pomiaru po montaż, w całej Małopolsce i nie tylko.</p><a class="btn f" href="#kontakt">Umów bezpłatną wycenę</a></div></div></div>
 
 <section><div class="wrap two"><h2 class="rv">Wnętrze, w którym czujesz się komfortowo</h2>
 <div class="rv"><p class="lead">Założyłem BLdesign dla osób, które cenią jakość, profesjonalizm i indywidualne podejście.</p>
@@ -90,7 +91,7 @@ dialog button{position:absolute;background:none;border:1px solid #fff5;color:#ff
 <script>
 const P=["nM4Tt0vC/743214741-122190702434866706-5581619288550109323","DDwF7Vgk/742241812-122190702476866706-6849822433417656821","YGxLt3g/742362089-122190702530866706-754546443482466684","V05BS6GC/742186073-122190702572866706-1817195624141388455","zWsZvZkF/743496910-122190702614866706-9066447215874832485","WpYgdqWR/763205089-122194065374866706-1592740344180321751","hx7D9y38/763692457-122194065344866706-329745125617210709","jPbHRf2f/763298613-122194065416866706-5301853869021329888","JjRxd4LB/763700993-122194065314866706-1390668107022955640"].map(s=>`https://i.ibb.co/${s}-n.jpg`);
 const g=document.getElementById('gal');
-P.forEach((u,n)=>g.insertAdjacentHTML('beforeend',`<button class="rv" data-i="${n}" aria-label="Powiększ zdjęcie ${n+1}"><img src="${u}" alt="Realizacja mebli na wymiar ${n+1}" loading="lazy"></button>`));
+P.forEach((u,n)=>g.insertAdjacentHTML('beforeend',`<button class="rv" data-i="${n}" aria-label="Powiększ zdjęcie ${n+1}"><img referrerpolicy="no-referrer" src="${u}" alt="Realizacja mebli na wymiar ${n+1}" loading="lazy"></button>`));
 const dlg=document.getElementById('lb'),im=dlg.querySelector('img'),L=[...g.children];let i=0;
 const show=n=>{i=(n+L.length)%L.length;im.src=P[i]};
 L.forEach((b,n)=>b.onclick=()=>{show(n);dlg.showModal()});
